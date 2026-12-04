@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Resume</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9e9e9;
+    font-family: Arial, sans-serif;
+    color: #222;
+    padding: 30px;
+}
+
+.resume {
+    max-width: 1100px;
+    margin: auto;
+    background: #f8f5ef;
+    padding: 50px;
+    border-radius: 30px;
+}
+
+/* HEADER */
+
+.header {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 25px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.profile {
+    display: flex;
+    justify-content: center;
+}
+
+.profile-bg {
+    width: 290px;
+    height: 300px;
+    background: #e9a5c9;
+    border: 2px solid #333;
+    border-radius: 150px 150px 5px 5px;
+    overflow: hidden;
+}
+
+.profile-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.intro h1 {
+    display: inline-block;
+    border: 2px solid #777;
+    border-radius: 30px;
+    padding: 10px 30px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.name,
+.item span,
+.timeline-item span {
+    color: #c77e6d;
+}
+
+.intro hr {
+    margin: 20px 0;
+    border: 1px solid #777;
+}
+
+.contact p {
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+/* MAIN CONTENT */
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+}
+
+h2 {
+    display: inline-block;
+    padding: 12px 35px;
+    border: 2px solid #555;
+    border-radius: 40px;
+    font-size: 27px;
+    margin-bottom: 25px;
+    color: #111;
+}
+
+.purple {
+    background: #b9a4d5;
+}
+
+.green {
+    background: #81df91;
+    margin-top: 25px;
+}
+
+.yellow {
+    background: #e4f27b;
+}
+
+.pink {
+    background: #e9a1c6;
+    margin-top: 30px;
+}
+
+.item {
+    margin-bottom: 25px;
+}
+
+.item span,
+.timeline-item span {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.item h3,
+.timeline-item h3 {
+    font-size: 16px;
+    margin-top: 8px;
+    margin-bottom: 5px;
+}
+
+.item p,
+.timeline-item p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #444;
+}
+
+/* SKILLS */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    border: 2px solid #777;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-size: 14px;
+    background: transparent;
+}
+
+/* SOFTWARE */
+
+.software {
+    display: grid;
+    grid-template-columns: repeat(3, 65px);
+    gap: 15px;
+}
+
+.software div {
+    width: 65px;
+    height: 65px;
+    border: 2px solid #555;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    background: #fff;
+}
+
+/* TIMELINE */
+
+.experience-title {
+    background: #81df91;
+    margin-top: 35px;
+    font-size: 20px;
+}
+
+.timeline {
+    border-left: 3px solid #b4a4ce;
+    margin-left: 10px;
+    padding-left: 25px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: #a99ac6;
+    border-radius: 50%;
+    left: -33px;
+    top: 4px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .resume {
+        padding: 25px;
+    }
+
+    .header {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .profile-bg {
+        width: 220px;
+        height: 230px;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .skills span {
+        font-size: 12px;
+    }
+
+}
+    </style>
+</head>
+<body>
+
+<div class="resume">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="profile">
+            <div class="profile-bg">
+                <img src="image.jpeg" alt="Profile Photo">
+            </div>
+        </div>
+
+        <div class="intro">
+            <h1>hi there!</h1>
+            <p>
+                I am <b class="name">Renuka P B</b>, a student in SKSVMACET college. 
+                I am presently studying 5th sem cse.
+            </p>
+
+            <hr>
+
+            <div class="contact">
+            
+                <p>📞 &nbsp; +91 7483526905/p>
+                <p>✉️ &nbsp; renubudhial83@gmail.com</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <!-- LEFT COLUMN -->
+        <section class="left">
+
+            <h2 class="purple">EDUCATION</h2>
+
+            <div class="item">
+                <span>2024-2028</span>
+                <h3>Bachelor of Engineering in Computer science</h3>
+                <p>SKSVMACET college of Engineering</p>
+            </div>
+
+            <div class="item">
+                <span></span>
+                <h3>Pre university</h3>
+                <p>Jss smpu college</p>
+            </div>
+
+            <h2 class="green">About Myself</h2>
+
+            <div class="item">
+                <span> Knowledge about</span>
+                <h3>Graphic and Brand Designer</h3>
+            </div>
+
+            <div class="item">
+                
+               
+            </div>
+
+            <div class="item">
+                <h3>Creative Mind</h3>
+                <p>Ablity to plan the things and guide (leardership quality)</p>
+            </div>
+
+
+        </section>
+
+        <!-- RIGHT COLUMN -->
+        <section class="right">
+
+            <h2 class="yellow">SKILLS</h2>
+
+            <div class="skills">
+                <span>Digital Illustration</span>
+                <span>Layout Design</span>
+                <span>Creative thinking</span>
+                <span>Video Editing</span>
+            </div>
+
+            <h2 class="pink">Programming language</h2>
+
+            <div class="programming language(skills)">
+                <div>C-programming</div>
+                <div>HTML</div>
+                <div>Python</div>
+                <div>css</div>
+                <div>C++</div>
+        
+            </div>
+
+            <h2 class="experience-title">OTHER EXPERIENCE</h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <span>2025 - 2026</span>
+                    <h3>College Hackton</h3>
+                    <p>E-commerce</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span>2025 - 2026</span>
+                    <h3>NPTEL-Exam</h3>
+                    <p>cleared(Cyber security)</p>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+</div>
+
+</body>
+</html>
